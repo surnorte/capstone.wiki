@@ -12,7 +12,7 @@ Plate Definitions
       ...
       Well Definitions
 
-`
+```
 {
     name:
     labels: [ {name: , value: }, {name: , value: }, ... , {name: , value: }]
@@ -22,4 +22,4 @@ Plate Definitions
          {row: , column: , labels: [{name: , value: }, {name: , value: }]}
     ]
 }
-`
+```
