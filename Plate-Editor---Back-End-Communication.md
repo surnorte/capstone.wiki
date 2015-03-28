@@ -6,11 +6,13 @@ The Client and the Back End will be exchanging JSON objects with the information
 
 The general structure will be nested objects, starting with the Plate editor, having as child's each well:
 
+```
 Plate Definitions
       Well Definitions
       Well Definitions
       ...
       Well Definitions
+```
 
 ```
 {
