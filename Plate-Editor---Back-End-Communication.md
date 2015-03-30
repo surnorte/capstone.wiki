@@ -23,11 +23,23 @@ Experiment Definitions (Group of Plates)
 ```
 {
     name:
-    labels: [ {name: , value: }, {name: , value: }, ... , {name: , value: }]
-    wells: [
-         {row: , column: , labels: [{name: , value: }, {name: , value: }]},
-         ...
-         {row: , column: , labels: [{name: , value: }, {name: , value: }]}
+    description:
+    plates: [
+        {name:
+        labels: [ {name: , value: }, {name: , value: }, ... , {name: , value: }]
+        wells: [
+             {row: , column: , labels: [{name: , value: }, {name: , value: }]},
+             ...
+             {row: , column: , labels: [{name: , value: }, {name: , value: }]}
+        ]},
+        ...
+        {name:
+        labels: [ {name: , value: }, {name: , value: }, ... , {name: , value: }]
+        wells: [
+             {row: , column: , labels: [{name: , value: }, {name: , value: }]},
+             ...
+             {row: , column: , labels: [{name: , value: }, {name: , value: }]}
+        ]},
     ]
 }
 ```
