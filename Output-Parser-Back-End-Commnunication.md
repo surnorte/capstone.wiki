@@ -32,7 +32,7 @@ Following there is a JSON example of the output parser configuration. Data of th
     "relativeToLeftX": 1,
     "relativeToLeftY": 1,
     "color": 0,
-    "typeOfChild": null
+    "typeOfFeature": "plate"
   },
   "experimentFeatures": [
     
@@ -54,7 +54,7 @@ Following there is a JSON example of the output parser configuration. Data of th
       "relativeToLeftX": 2,
       "relativeToLeftY": 5,
       "color": 1,
-      "typeOfChild": "data",
+      "typeOfFeature": "data",
       "importData": true
     },
     {
@@ -73,7 +73,7 @@ Following there is a JSON example of the output parser configuration. Data of th
       "relativeToLeftX": 1,
       "relativeToLeftY": 5,
       "color": 2,
-      "typeOfChild": "unique",
+      "typeOfFeature": "unique",
       "importData": true
     }
   ],
