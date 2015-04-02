@@ -82,4 +82,4 @@ Following there is a JSON example of the output parser configuration. Data of th
   "gridFormat": true
 }
 
-```'''
+```
