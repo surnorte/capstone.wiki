@@ -84,7 +84,7 @@ Following there is a JSON example of the output parser configuration. Data of th
 
 ```
 
-'''
+```
 [Log] ImportData (parsingConfigCreator.js, line 124)
 experimentFeatures: Object
 author: "Peter H
