@@ -84,7 +84,20 @@ Following there is a JSON example of the output parser configuration. Data of th
 
 ```
 ## Import Data
-The ImportData objects will contain the data results of parsing a assay machine results file using a user specified parsing configuration. 
+The ImportData objects will contain the data results of parsing a assay machine results file using a user specified parsing configuration. ImportData objects contain 4 fields. The first is an identifier for the experiment, which will correspond to the experiment identifier for the plate set created in the plate map editor. The other three fields are objects that contain the labels for the import data at the well, plate, and experiment levels. These label containing objects are really nested objects that contain all of the information to place a label correctly the general structure is as follows:
+
+```
+function ImportData(experimentIdentifier){
+    this.experimentIdentifier = -1;
+    this.experimentLabels = {category -> label}; // a 1D - object keyed on category
+    this.plateLabels = {plateId -> {category -> label}};  // a 2D nested object keyed on plateID, then category
+    this.wellLabels = {plateId->{row->{column->{category->label}}}}  // a 4D nested object keyed on plateID, well 
+                                                                     // row, well column, and then category
+}
+```
+
+a sample of what an import data object looks like is as follows:
+
 ```
 [Log] ImportData (parsingConfigCreator.js, line 124)
 experimentFeatures: Object
