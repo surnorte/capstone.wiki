@@ -84,16 +84,38 @@ Following there is a JSON example of the output parser configuration. Data of th
 
 ```
 ## Import Data
-The ImportData objects will contain the data results of parsing an assay machine results file using a user specified parsing configuration. ImportData objects contain 4 fields. The first is an identifier for the experiment, which will correspond to the experiment identifier for the plate set created in the plate map editor. The other three fields are objects that contain the labels for the import data at the well, plate, and experiment levels. These label containing objects are really nested objects that contain all of the information to place a label correctly. 
+The ImportData objects will contain the data results of parsing an assay machine results file using a user specified parsing configuration. ImportData objects contain 5 fields. The first is an identifier for the experiment, which will correspond to the experiment identifier for the plate set created in the plate map editor. The second is an identifier for the template. The other three fields are objects that contain the labels for the import data at the well, plate, and experiment levels. These label containing objects are really nested objects that contain all of the information to place a label correctly. 
 The experimentIdentifier, plateID, row, and column values are used to match the results data with the plate maps generated in the plate editor. The general structure is as follows:
 
 ```
-function ImportData(experimentIdentifier){
-    this.experimentIdentifier = -1;
-    this.experimentLabels = {category -> label}; // a 1D - object keyed on category
-    this.plateLabels = {plateId -> {category -> label}};  // a 2D nested object keyed on plateID, then category
-    this.wellLabels = {plateId->{row->{column->{category->label}}}}  // a 4D nested object keyed on plateID, well 
-                                                                     // row, well column, and then category
+ImportData: {
+       experimentId: value,     --> ID of the experimental plate map set that the results apply to, according to the db
+       parsingId: value,       --> ID of the parsing configuration, according to the db
+       experimentFeatures: {
+            labels: [{key: XXX, value: XXX}, ... , {key: XXX, value: XXX}]
+       },
+       plates: [
+          {PLATE_OBJECT}, ..., {PLATE_OBJECT} 
+       ]
+   }
+
+PLATE_OBJECT
+------------
+{
+   labels: [{key: XXX, value: XXX}, ... , {key: XXX, value: XXX}],
+   rows: [{ROW_OBJECTS}, ... , {ROW_OBJECTS}]
+}
+
+ROW_OBJECTS
+------------
+{
+   columns: [{WELL_OBJECT}, ... , {WELL_OBJECT}]
+}
+
+WELL_OBJECT
+-----------
+{
+   labels: [{key: XXX, value: XXX}, ... , {key: XXX, value: XXX}]
 }
 ```
 
