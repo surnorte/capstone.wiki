@@ -84,7 +84,8 @@ Following there is a JSON example of the output parser configuration. Data of th
 
 ```
 ## Import Data
-The ImportData objects will contain the data results of parsing a assay machine results file using a user specified parsing configuration. ImportData objects contain 4 fields. The first is an identifier for the experiment, which will correspond to the experiment identifier for the plate set created in the plate map editor. The other three fields are objects that contain the labels for the import data at the well, plate, and experiment levels. These label containing objects are really nested objects that contain all of the information to place a label correctly the general structure is as follows:
+The ImportData objects will contain the data results of parsing a assay machine results file using a user specified parsing configuration. ImportData objects contain 4 fields. The first is an identifier for the experiment, which will correspond to the experiment identifier for the plate set created in the plate map editor. The other three fields are objects that contain the labels for the import data at the well, plate, and experiment levels. These label containing objects are really nested objects that contain all of the information to place a label correctly. 
+The experimentIdentifier, plateID, row, and column values are used to match the results data with the plate maps generated in the plate editor. The general structure is as follows:
 
 ```
 function ImportData(experimentIdentifier){
@@ -96,7 +97,7 @@ function ImportData(experimentIdentifier){
 }
 ```
 
-a sample of what an import data object looks like is as follows:
+a sample of what an import data object looks like for a file import containing 24 16x24 well plates is as follows:
 
 ```
 ImportData {
