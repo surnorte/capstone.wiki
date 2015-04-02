@@ -83,7 +83,7 @@ Following there is a JSON example of the output parser configuration. Data of th
 }
 
 ```
-
+The ImportData objects will contain the data results of parsing a assay machine results file using a user specified parsing configuration. 
 ```
 [Log] ImportData (parsingConfigCreator.js, line 124)
 experimentFeatures: Object
