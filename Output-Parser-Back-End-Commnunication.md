@@ -83,3 +83,136 @@ Following there is a JSON example of the output parser configuration. Data of th
 }
 
 ```
+
+'''
+[Log] ImportData (parsingConfigCreator.js, line 124)
+experimentFeatures: Object
+author: "Peter H
+"
+date: "107640
+"
+__proto__: Object
+experimentIdentifier: "test identifier"
+plateFeatures: Object
+__proto__: Object
+wellFeatures: Object
+plate 0: Object
+0: Object
+0: Object
+MSE: "0.0110"
+rate: "19.484"
+__proto__: Object
+1: Object
+2: Object
+3: Object
+4: Object
+5: Object
+6: Object
+7: Object
+8: Object
+9: Object
+10: Object
+11: Object
+12: Object
+13: Object
+14: Object
+15: Object
+16: Object
+17: Object
+18: Object
+19: Object
+20: Object
+21: Object
+22: Object
+23: Object
+__proto__: Object
+1: Object
+2: Object
+3: Object
+4: Object
+5: Object
+6: Object
+7: Object
+8: Object
+9: Object
+10: Object
+11: Object
+12: Object
+13: Object
+14: Object
+15: Object
+__proto__: Object
+plate 1: Object
+plate 2: Object
+plate 3: Object
+plate 4: Object
+plate 5: Object
+plate 6: Object
+plate 7: Object
+plate 8: Object
+plate 9: Object
+plate 10: Object
+plate 11: Object
+plate 12: Object
+plate 13: Object
+plate 14: Object
+plate 15: Object
+plate 16: Object
+plate 17: Object
+plate 18: Object
+plate 19: Object
+plate 20: Object
+plate 21: Object
+plate 22: Object
+plate 23: Object
+plate 24: Object
+plate 25: Object
+plate 26: Object
+plate 27: Object
+plate 28: Object
+plate 29: Object
+plate 30: Object
+plate 31: Object
+plate 32: Object
+plate 33: Object
+plate 34: Object
+plate 35: Object
+plate 36: Object
+plate 37: Object
+plate 38: Object
+plate 39: Object
+plate 40: Object
+plate 41: Object
+plate 42: Object
+plate 43: Object
+plate 44: Object
+plate 45: Object
+plate 46: Object
+plate 47: Object
+plate 48: Object
+plate 49: Object
+plate 50: Object
+plate 51: Object
+plate 52: Object
+plate 53: Object
+plate 54: Object
+plate 55: Object
+plate 56: Object
+plate 57: Object
+plate 58: Object
+plate 59: Object
+plate 60: Object
+plate 61: Object
+plate 62: Object
+plate 63: Object
+plate 64: Object
+plate 65: Object
+plate 66: Object
+plate 67: Object
+plate 68: Object
+plate 69: Object
+plate 70: Object
+plate 71: Object
+__proto__: Object
+__proto__: ImportData
+```
