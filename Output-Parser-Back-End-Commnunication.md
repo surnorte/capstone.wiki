@@ -99,22 +99,53 @@ function ImportData(experimentIdentifier){
 a sample of what an import data object looks like is as follows:
 
 ```
-[Log] ImportData (parsingConfigCreator.js, line 124)
+[Log] ImportData (parsingConfigCreator.js, line 123)
 experimentFeatures: Object
 author: "Peter H
 "
-date: "107640
+date: "19-Oct-2006
 "
 __proto__: Object
 experimentIdentifier: "test identifier"
 plateFeatures: Object
-__proto__: Object
 wellFeatures: Object
 plate 0: Object
 0: Object
 0: Object
 MSE: "0.0110"
-rate: "19.484"
+Rate: "19.484"
+__proto__: Object
+1: Object
+MSE: "0.0032"
+Rate: "20.471"
+__proto__: Object
+2: Object
+3: Object
+4: Object
+5: Object
+6: Object
+7: Object
+8: Object
+9: Object
+10: Object
+11: Object
+12: Object
+13: Object
+14: Object
+15: Object
+16: Object
+17: Object
+18: Object
+19: Object
+20: Object
+21: Object
+22: Object
+23: Object
+__proto__: Object
+1: Object
+0: Object
+MSE: "0.0021"
+Rate: "18.346"
 __proto__: Object
 1: Object
 2: Object
@@ -140,7 +171,6 @@ __proto__: Object
 22: Object
 23: Object
 __proto__: Object
-1: Object
 2: Object
 3: Object
 4: Object
@@ -219,6 +249,51 @@ plate 60: Object
 plate 61: Object
 plate 62: Object
 plate 63: Object
+0: Object
+0: Object
+MSE: "0.0003"
+Rate: "23.650"
+__proto__: Object
+1: Object
+2: Object
+3: Object
+4: Object
+5: Object
+6: Object
+7: Object
+8: Object
+9: Object
+10: Object
+11: Object
+12: Object
+13: Object
+14: Object
+15: Object
+16: Object
+17: Object
+18: Object
+19: Object
+20: Object
+21: Object
+22: Object
+23: Object
+__proto__: Object
+1: Object
+2: Object
+3: Object
+4: Object
+5: Object
+6: Object
+7: Object
+8: Object
+9: Object
+10: Object
+11: Object
+12: Object
+13: Object
+14: Object
+15: Object
+__proto__: Object
 plate 64: Object
 plate 65: Object
 plate 66: Object
@@ -229,4 +304,5 @@ plate 70: Object
 plate 71: Object
 __proto__: Object
 __proto__: ImportData
+
 ```
