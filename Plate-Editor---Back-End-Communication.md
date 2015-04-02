@@ -21,6 +21,16 @@ Experiment Definitions (Group of Plates)
 ```
 
 ```
+	"plate":[
+		{	
+			"name": "my name",
+			"labels":[{"category": "c1", "name": "l1", "value": ""}],
+			"wells":[
+				{"row": XXX, "column": XXX, "groupName": "L76", "control": "positive/negative/empty/null" , "labels":[{"category": "c1", "name": "l1", "color": "#88916f"}]}
+
+			]
+		}
+	]
 {
     name:
     description:
