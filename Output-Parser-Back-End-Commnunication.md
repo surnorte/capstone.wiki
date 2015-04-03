@@ -104,16 +104,16 @@ PLATE_OBJECT
    rows: [{ROW_OBJECTS}, ... , {ROW_OBJECTS}]
 }
 
-ROW_OBJECTS
+ROW_OBJECT
 ------------
 {
-   columns: [{LABEL_OBJECT}, ... , {LABEL_OBJECT}]
+   columns: [{WELL_OBJECT}, ... , {WELL_OBJECT}]
 }
 
-COLUMN_OBJECT
+WELL_OBJECT
 -------------
 {
-   labels: {LABEL_OBJECT}
+   labels: LABEL_OBJECT
 }
 
 LABEL_OBJECT
