@@ -91,9 +91,7 @@ The experimentIdentifier, plateID, row, and column values are used to match the 
 ImportData: {
        experimentID: value,     --> ID of the experimental plate map set that the results apply to, according to the db
        parsingID: value,       --> ID of the parsing configuration, according to the db
-       experimentFeatures: {
-            labels: [{key: XXX, value: XXX}, ... , {key: XXX, value: XXX}]
-       },
+       experimentFeatures: LABEL_OBEJCT
        plates: [
           {PLATE_OBJECT}, ..., {PLATE_OBJECT} 
        ]
@@ -102,32 +100,31 @@ ImportData: {
 PLATE_OBJECT
 ------------
 {
-   labels: [{key: XXX, value: XXX}, ... , {key: XXX, value: XXX}],
+   labels: LABEL_OBJECT,
    rows: [{ROW_OBJECTS}, ... , {ROW_OBJECTS}]
 }
 
 ROW_OBJECTS
 ------------
 {
-   columns: [{WELL_OBJECT}, ... , {WELL_OBJECT}]
+   columns: [{LABEL_OBJECT}, ... , {LABEL_OBJECT}]
 }
 
-WELL_OBJECT
+LABEL_OBJECT
 -----------
-{
-   labels: [{key: XXX, value: XXX}, ... , {key: XXX, value: XXX}]
-}
+{category0: labelValue0, ... , categoryN: labelValueN}
+
 ```
 This complex structure allow intuitive/readable calls to get values from the ImportData objects like the following:
 ```
-importData.experimentFeatures.labels[0].key // gives the key of the 0th experiment level feature label
-importData.experimentFeatures.labels[0].value // gives the value of the 0th experiment level feature label
-importData.plates[0].rows[0].columns[0].labels[0].key // gives the key of the 0th well level feature label for the
-                                                      // 0th row and 0th column on the 0th plate
-importData.plates[0].rows[0].columns[0].labels[0].value // gives the value of the 0th well level feature label for 
-                                                        // the 0th row and 0th column on the 0th plate
-importData.plates[0].labels[0].key  // gives the key of the the 0th plate level feature label of the 0th plate
-importData.plates[0].labels[0].value  // gives the value of the the 0th plate level feature label of the 0th plate
+importData.experimentFeatures.categoryI // gives the value of the experiment level feature label with category name 
+                                        // "categoryI"
+importData.plates[0].rows[0].columns[0].categoryI // gives the value of the well level feature label with the
+                                                  // with the category name "categoryI" for the 0th row and 0th 
+                                                  // column on the 0th plate
+
+importData.plates[0].labels.categoryI  // gives the value of the plate level feature label with the category name 
+                                       //"categoryI" of the 0th plate
 ```
 
 a sample of what an import data object looks like for a file import containing 24 16x24 well plates is as follows:
