@@ -91,7 +91,7 @@ The experimentIdentifier, plateID, row, and column values are used to match the 
 ImportData: {
        experimentID: value,     --> ID of the experimental plate map set that the results apply to, according to the db
        parsingID: value,       --> ID of the parsing configuration, according to the db
-       experimentFeatures: LABEL_OBEJCT
+       experimentFeatures: {labels: LABEL_OBJECT}
        plates: [
           {PLATE_OBJECT}, ..., {PLATE_OBJECT} 
        ]
@@ -110,6 +110,12 @@ ROW_OBJECTS
    columns: [{LABEL_OBJECT}, ... , {LABEL_OBJECT}]
 }
 
+COLUMN_OBJECT
+-------------
+{
+   labels: {LABEL_OBJECT}
+}
+
 LABEL_OBJECT
 -----------
 {category0: labelValue0, ... , categoryN: labelValueN}
@@ -117,13 +123,13 @@ LABEL_OBJECT
 ```
 This complex structure allow intuitive/readable calls to get values from the ImportData objects like the following:
 ```
-importData.experimentFeatures.categoryI // gives the value of the experiment level feature label with category name 
-                                        // "categoryI"
-importData.plates[0].rows[0].columns[0].categoryI // gives the value of the well level feature label with the
-                                                  // with the category name "categoryI" for the 0th row and 0th 
-                                                  // column on the 0th plate
+importData.experimentFeatures.labels[categoryI] // gives the value of the experiment level feature label with 
+                                                // category name "categoryI"
+importData.plates[0].rows[0].columns[0].labels[categoryI] // gives the value of the well level feature label with                          
+                                                          // the with the category name "categoryI" for the 0th row 
+                                                          // and 0th column on the 0th plate
 
-importData.plates[0].labels.categoryI  // gives the value of the plate level feature label with the category name 
+importData.plates[0].labels[categoryI]  // gives the value of the plate level feature label with the category name 
                                        //"categoryI" of the 0th plate
 ```
 
@@ -134,21 +140,25 @@ ImportData {
    experimentID: "00483952"
    parsingID: "30402204"
    experimentFeatures: {
-      author: "Peter H"
-      date: "19-Oct-2006"
+      labels: {
+         author: "Peter H"
+         date: "19-Oct-2006"
+      }
    }
    plates: [
       {
          labels: {
             temp: "23.5"
-         }
+         },
          rows: [
             {
                columns: [
                   {
-                     Rate: "19.484",
-                     MSE: "0.0110"
-                     WellQC: "Good"
+                     labels: {
+                        Rate: "19.484",
+                        MSE: "0.0110",
+                        WellQC: "Good"
+                     }
                   },
                   {<< column 1 not shown for the sake of brevity>>},
                   {<< column 2 not shown for the sake of brevity>>},
