@@ -134,43 +134,21 @@ ImportData {
    experimentID: "00483952"
    parsingID: "30402204"
    experimentFeatures: {
-      labels: [
-         {
-            key: "author"
-            value: "Peter H"
-         },
-         {
-            key: "date"
-            value: "19-Oct-2006"
-         }
-      ]
+      author: "Peter H"
+      date: "19-Oct-2006"
    }
    plates: [
       {
-         labels: [
-            {
-               key: "temp"
-               value: "23.5"
-            }
-         ]
+         labels: {
+            temp: "23.5"
+         }
          rows: [
             {
                columns: [
                   {
-                     labels: [
-                        {
-                           key: "Rate"
-                           label: "19.484"
-                        },
-                        {
-                           key: "MSE"
-                           label: "0.0110"
-                        },
-                        {
-                           key: "WellQC"
-                           label: "Good"
-                        }
-                     ]
+                     Rate: "19.484",
+                     MSE: "0.0110"
+                     WellQC: "Good"
                   },
                   {<< column 1 not shown for the sake of brevity>>},
                   {<< column 2 not shown for the sake of brevity>>},
