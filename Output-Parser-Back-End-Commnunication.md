@@ -100,6 +100,7 @@ ImportData: {
 PLATE_OBJECT
 ------------
 {
+   plateID: plateIDValue,
    labels: LABEL_OBJECT,
    rows: [{ROW_OBJECTS}, ... , {ROW_OBJECTS}]
 }
@@ -131,6 +132,7 @@ importData.plates[0].rows[0].columns[0].labels[categoryI] // gives the value of 
 
 importData.plates[0].labels[categoryI]  // gives the value of the plate level feature label with the category name 
                                        //"categoryI" of the 0th plate
+importData.plates[0].plateID // gives the plate identifier of the 0th plate in the data import
 ```
 
 a sample of what an import data object looks like for a file import containing 24 16x24 well plates is as follows:
