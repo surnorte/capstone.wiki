@@ -149,6 +149,7 @@ ImportData {
    }
    plates: [
       {
+         plateID: "0038582478",
          labels: {
             temp: "23.5"
          },
