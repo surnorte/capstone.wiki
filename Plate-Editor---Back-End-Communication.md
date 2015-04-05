@@ -2,7 +2,7 @@
 
 The Client and the Back End will be exchanging JSON objects with the information of the Plate Editor.
 
-## JSON Structure
+## Template structure
 
 The general structure will be nested objects, starting with the Plate editor, having as child's each well:
 
@@ -21,35 +21,56 @@ Experiment Definitions (Group of Plates)
 ```
 
 ```
-	"plate":[
-		{	
-			"name": "my name",
-			"labels":[{"category": "c1", "name": "l1", "value": ""}],
-			"wells":[
-				{"row": XXX, "column": XXX, "groupName": "L76", "control": "positive/negative/empty/null" , "labels":[{"category": "c1", "name": "l1", "color": "#88916f"}]}
-
-			]
-		}
-	]
 {
     name:
     description:
-    plates: [
-        {name:
-        labels: [ {name: , value: }, {name: , value: }, ... , {name: , value: }]
+    plates: {
+        name: XXX, 
+        labels: [ {name: , value: }, {name: , value: }, ... , {name: , value: }],
         wells: [
-             {row: , column: , labels: [{name: , value: }, {name: , value: }]},
+             {row: , column: , control: , groupName: , labels: [{name: , value: }, {name: , value: }]},
              ...
-             {row: , column: , labels: [{name: , value: }, {name: , value: }]}
-        ]},
-        ...
-        {name:
-        labels: [ {name: , value: }, {name: , value: }, ... , {name: , value: }]
-        wells: [
-             {row: , column: , labels: [{name: , value: }, {name: , value: }]},
-             ...
-             {row: , column: , labels: [{name: , value: }, {name: , value: }]}
-        ]},
-    ]
+             {row: , column: , control: , groupName: , labels: [{name: , value: }, {name: , value: }]}
+        ]
+     }
+    
+}
+
+eg:
+{
+   "plate": {
+       "wells": [
+           {
+               "row": "2",
+               "column": "2",
+               "control": null,
+               "labels": [],
+               "groupName": "A1"
+           }
+       ]
+   }
+}
+```
+
+## Experiment structure
+
+```
+{
+  "plate": {
+      "assay": "optional description of the assay",
+      "labels": [ set of labels for the plate level ],
+      "experimentID": 'XXX',           --> this field is required
+      "templateID": 'XXX',             --> this field is required
+      "plateID": 'barcode',            --> this field is required
+      "wells": [
+          {
+              "row": "2",
+              "column": "2",
+              "control": null,
+              "labels": [],
+              "groupName": "A1"
+          }
+      ]
+  }
 }
 ```
