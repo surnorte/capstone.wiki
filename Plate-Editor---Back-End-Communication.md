@@ -66,9 +66,7 @@ eg:
           {
               "row": "2",
               "column": "2",
-              "control": null,
-              "labels": [],
-              "groupName": "A1"
+              "labels": []
           }
       ]
   }
