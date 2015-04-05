@@ -124,15 +124,18 @@ LABEL_OBJECT
 ```
 This complex structure allow intuitive/readable calls to get values from the ImportData objects like the following:
 ```
-importData.experimentFeatures.labels[categoryI] // gives the value of the experiment level feature label with 
-                                                // category name "categoryI"
-importData.plates[0].rows[0].columns[0].labels[categoryI] // gives the value of the well level feature label with                          
-                                                          // the with the category name "categoryI" for the 0th row 
-                                                          // and 0th column on the 0th plate
+importData.experimentFeatures.labels[category] 
+// gives the value of the experiment level feature with the category name "category"
 
-importData.plates[0].labels[categoryI]  // gives the value of the plate level feature label with the category name 
-                                       //"categoryI" of the 0th plate
-importData.plates[0].plateID // gives the plate identifier of the 0th plate in the data import
+importData.plates[plate].rows[plateRow].columns[plateColumn].labels[category] 
+// gives the value of the well level feature with plate index number "plate", row index "plateRow", and column index
+// "plateColumn" 
+                                             
+
+importData.plates[plate].labels[category]  
+// gives the value of the plate level feature label with the category name "category" of the plate at index number
+// "plate"
+importData.plates[plate].plateID // gives the plate identifier of the plate at index number "plate"
 ```
 
 a sample of what an import data object looks like for a file import containing 24 16x24 well plates is as follows:
