@@ -52,7 +52,7 @@ eg:
 }
 ```
 
-## Experiment structure
+## Plate structure
 
 ```
 {
