@@ -72,3 +72,9 @@ eg:
   }
 }
 ```
+
+### Structure for the labels
+```
+{category: , name: , value: , id: }
+```
+**id**: optional field that corresponds to the id of the database. For example, when completing the compounds, it would be selected from a list (if not added). So when the label is selected, the id is passed. If not, the category/name/value for creating a new label.
