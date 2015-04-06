@@ -237,3 +237,25 @@ ImportData {
 }
 
 ```
+
+
+# Server Methods
+
+## Equipment
+
+equipment/save
+-------------
+expects a JSON structure according to the above definition
+
+
+## Results
+
+result/read/id          
+-------------
+id of the Results, returns a JSON structure according to the above definitions
+
+
+rawData/save               
+-------------
+expects a JSON structure according to the above definitions
+returns JSON with an error if something failed if not the structure
