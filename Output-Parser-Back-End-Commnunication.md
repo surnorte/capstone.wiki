@@ -114,7 +114,9 @@ ROW_OBJECT
 WELL_OBJECT
 -------------
 {
-   labels: LABEL_OBJECT
+   labels: LABEL_OBJECT,
+   rawData: LABEL_OBJECT,
+   normalizedData: LABEL_OBJECT,
 }
 
 LABEL_OBJECT
