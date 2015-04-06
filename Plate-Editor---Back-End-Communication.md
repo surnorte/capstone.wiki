@@ -26,11 +26,11 @@ Experiment Definitions (Group of Plates)
     description:
     plates: {
         name: XXX, 
-        labels: [ {name: , value: }, {name: , value: }, ... , {name: , value: }],
+        labels: [ {LABEL_OBJECT}, {LABEL_OBJECT}, ... , {LABEL_OBJECT}],
         wells: [
-             {row: , column: , control: , groupName: , labels: [{name: , value: }, {name: , value: }]},
+             {row: , column: , control: , groupName: , labels: [{LABEL_OBJECT}, {LABEL_OBJECT}]},
              ...
-             {row: , column: , control: , groupName: , labels: [{name: , value: }, {name: , value: }]}
+             {row: , column: , control: , groupName: , labels: [{LABEL_OBJECT}, {LABEL_OBJECT}]}
         ]
      }
     
@@ -44,7 +44,7 @@ eg:
                "row": "2",
                "column": "2",
                "control": null,
-               "labels": [],
+               "labels": [{LABEL_OBJECT}, {LABEL_OBJECT}],
                "groupName": "A1"
            }
        ]
