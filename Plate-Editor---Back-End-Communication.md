@@ -52,7 +52,7 @@ eg:
 }
 ```
 
-## Plate structure
+## Plate structure (PlateSet)
 
 ```
 {
@@ -78,3 +78,21 @@ eg:
 {category: , name: , value: , id: }
 ```
 **id**: optional field that corresponds to the id of the database. For example, when completing the compounds, it would be selected from a list (if not added). So when the label is selected, the id is passed. If not, the category/name/value for creating a new label.
+
+# Server Methods
+
+plateTemplate/getPlate/id
+-------------
+id of the template, returns JSON structure according to the above definition
+
+plateTemplate/save          
+-------------
+expects a JSON structure according to the above definition
+
+plate/read/id               
+-------------
+id of the PlateSet, returns a JSON structure of the plateaccording to the above definition 
+
+plate/save
+-------------
+expects a JSON structure according to the above definition
