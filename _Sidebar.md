@@ -3,7 +3,12 @@
 * [Configuration](https://github.com/surnorte/capstone/wiki/Configuration)
 
 # Architecture
+* [UML](https://github.com/surnorte/capstone/wiki/UML)
 
 # Documentation
+* Compounds Import
+* Template Export
+* Experiment Export
+* Output Parser Export
 
 
