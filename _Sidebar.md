@@ -1,5 +1,5 @@
 # Project Layout
-* Introduction
+* [Introduction](https://github.com/surnorte/capstone/wiki/Introduction)
 * Configuration
 
 # Architecture
