@@ -1,3 +1,5 @@
+# Design Structure
+
 The next figure shows the UML of the project:
 
 ![UML](https://github.com/surnorte/capstone/blob/master/web-app/images/UML.png)
