@@ -4,12 +4,10 @@ Name:  DomainLabel
 Purpose: This class breaks the many-to-many relationship between the Label class and the different domain classes of the editor package. Since each Label can be assigned to many objects and each object can have any labels, this class is needed.
 Attributes:
 
-Type
-Attribute Name
-Description
-Label
-label
-The Label object it references.
+Type | Attribute Name | Description | 
+Label| label|The Label object it references.
+
+
 Long
 domainId
 The id of the domain object it references.
