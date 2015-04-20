@@ -18,7 +18,33 @@ In the plate editor, the user will be able to:
 + Export data generated into CSV files
 
 ## Output Parser
-The objective of this module is to build 
+The objective of this module is to be able to read from any equipment in the market that produce CSV files. For that, the user will be able to:
++ Import CSV files with the data
++ Create parsing configurations for any equipment
++ Retrieve saved configurations
++ Export data of any equipment in one well known format
++ Match the results to experiments created in the Plate Editor section
+
+## Results
+A basic QA/QC can be done with the results parsed, with basic visualizations. Results can be saved for later retrieval.
+
+## User Administration
+The system supports three different roles:
++ Super Administrator
++ Administrator
++ Scientist 
+
+### Scientists
+The Scientist will be able to store/retrieve different set of information such as plate templates, experiments, parsing configurations and results.
+
+### Administrators
+Will be able to create/modify/delete users plus all the scientists capabilities.
+
+### Super Administrators
+The purpose of this role is only for developers, being not only administrators of the system, but also having access to the console to execute scripts directly on the server.
+
+
+
 
 
 
