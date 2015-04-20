@@ -1,4 +1,4 @@
-# Design Structure
+# Design
 
 The next figure shows the UML of the project:
 
