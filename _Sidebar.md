@@ -4,6 +4,8 @@
 
 # Architecture
 * [UML](https://github.com/surnorte/capstone/wiki/UML)
+* Detailed Overview
+* Object Dictionary
 
 # Documentation
 * Compounds Import
