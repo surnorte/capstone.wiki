@@ -1,5 +1,3 @@
-Object Dictionary
-
 **Name**:  DomainLabel
 
 **Purpose**: This class breaks the many-to-many relationship between the Label class and the different domain classes of the editor package. Since each Label can be assigned to many objects and each object can have any labels, this class is needed.
@@ -20,6 +18,8 @@ Object Dictionary
 -To the Well, PlateTemplate, PlateSet and ExperimentalPlateSet objects through the combination of domainId and labelType properties. This was a convenient method of implementing just one class that could hold multiple domain classes. This allows the design to scale if desired by adding an extra labelType-domainId combination, without the need of adding an extra class to break the many-to-many relationship that could exist with the Label class.
 -An association to the PlateSet if the label corresponds to an experiment. If null, it’s a label of the template. This means that any experiment using the template would also have the label.
 
+
+***
 
 
 
