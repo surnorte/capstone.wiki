@@ -21,6 +21,25 @@
 
 ***
 
+**Name**:  Label
+
+**Purpose**: Storing the labels of the different domain objects.
+
+**Attributes**:
+
+| Type        | Attribute Name           | Description  |
+| ------------- |:-------------:| -----:|
+| String      | category | The category to which the label belongs to. |
+|String|name|The name of the label.|
+|String|value|The value it may take.|
+
+**Methods**: besides the standard accessors and mutators, this class does not implement any method.
+
+**Associations**:
+-To the DomainLabel class, that will break the many-to-many relationship
+
+***
+
 
 
 
