@@ -33,3 +33,23 @@ This allows the system to dynamically learn how to parse different equipment wit
 ## Result Class Diagram
 
 ![Result Class Diagram](https://github.com/surnorte/capstone/blob/master/web-app/images/result_class_diagram.png)
+
+Once a file has been parsed, it’s stored conveniently in multiple domain classes. The Result domain class holds the information of the Equipment and ExperimentalPlateSet used. With that, each plate of the result is stored in the ResultPlate class. Then, each well of the plate is stored in the ResultWell that is linked to the experiment Well object.
+
+At this point, the results that are stored into the wells are connected to the wells defined in the experiment with the use of the barcode of the real physical plate. In this way it’s possible to join the information of the template and experiment to the results obtained.
+
+Each Result, ResultPlate and ResultWell may have different labels or values stored. This is achieved with the ResultLabel class. With the help of the internal properties labelType (WELL, PLATE or RESULT) and scope (LABEL, RAW_DATA or NORMALIZED_DATA), it can be differentiated the type of data that the class is storing: either a label or a value (the raw data or data that has been processed) and with the labelType and domainId it is identified to which level it would be applied that label. 
+
+## Enumerators
+
+Some enumerators have been used in the different domain classes to define the property type.
+These are:
+
+![Enumerator](https://github.com/surnorte/capstone/blob/master/web-app/images/enumerators.png)
+
+For the DomainLabel class, the enumerator is used together with the domainId property to uniquely identify a domain class.
+
+The WellControl enumerator is used to identify the type of well.
+
+In the case of the ResultLabel domain class, both enumerators LabelScope and LabelType define the type of label and to which object it’s applied: if it’s the numeric data value, it’s stored either as a RAW_DATA or NORMALIZED_DATA depending what type of data is and it applies to the WELL level. If not it’s a LABEL that could be either at the experiment level (RESULT), or the PLATE or WELL level.
+
