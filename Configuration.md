@@ -10,7 +10,9 @@ This project has been developed using Groovy and Grails. This section has the ba
 # Setup
 
 ## Database Configuration
-The first thing that has to be configured is the database that will be used. Once the project has been downloaded, going to: ```Project Folder/grails-app/conf/DataSource.groovy``` the configuration can be done.
+The first thing that has to be configured is the database that will be used. By default, the project will be using JDBC.
+
+Once the project has been downloaded, going to: ```Project Folder/grails-app/conf/DataSource.groovy``` the configuration can be done.
 
 Three different databases can be configured:
 + One for development
@@ -42,5 +44,13 @@ def superAdmin = Role.findOrCreateByAuthority("ROLE_SUPER_ADMIN").save(flush: tr
 ScientistRole.findOrCreateByScientistAndRole(admin, externalUser).save(flush: true)
 ScientistRole.findOrCreateByScientistAndRole(admin, adminUser).save(flush: true)
 ScientistRole.findOrCreateByScientistAndRole(scientist, externalUser).save(flush: true)
+```
 
+## Running
+Once the basic setup has been done, the program is ready to run. For that, the common grails commands shall be executed:
+
+```
+grails run-app      --> for running locally
+grails war          --> for creating a war file
+grails prod run-app --> for running locally but in production environment
 ```
