@@ -1,4 +1,4 @@
-# Project Layout
+# Introduction
 * [Welcome](https://github.com/surnorte/capstone/wiki/)
 * [Configuration](https://github.com/surnorte/capstone/wiki/Configuration)
 
