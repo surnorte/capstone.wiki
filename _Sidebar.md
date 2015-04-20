@@ -4,7 +4,7 @@
 
 # Architecture
 * [UML](https://github.com/surnorte/capstone/wiki/UML)
-* Detailed Overview
+* [Detailed Overview](https://github.com/surnorte/capstone/wiki/Detailed-Overview)
 * Object Dictionary
 
 # Documentation
