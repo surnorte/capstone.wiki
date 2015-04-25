@@ -23,6 +23,8 @@ Experiment Definitions (Group of Plates)
 ```
 {
     name:
+    width:
+    height:
     description:
     plates: {
         name: XXX, 
