@@ -10,7 +10,7 @@ This project has been developed using Groovy and Grails. This section has the ba
 # Setup
 
 ## Database Configuration
-The first thing that has to be configured is the database that will be used. By default, the project will be using JDBC.
+The first thing that has to be configured is the database that will be used. By default, the project will be using H2.
 
 Once the project has been downloaded, going to: ```Project Folder/grails-app/conf/DataSource.groovy``` the configuration can be done.
 
@@ -19,7 +19,7 @@ Three different databases can be configured:
 + One for testing
 + One for production
 
-For that, in this file, under environments the proper information should be set. If a JDBC database is used, no further configurations are needed. Instead, if PostgreSql or MySQL or some other database is used, in the ```Project Folder/grails-app/conf/BuildConfig.groovy``` file, in the dependencies the proper driver should be added:
+For that, in this file, under environments the proper information should be set. If an H2 database is used, no further configurations are needed. Instead, if PostgreSql or MySQL or some other database is used, in the ```Project Folder/grails-app/conf/BuildConfig.groovy``` file, in the dependencies the proper driver should be added:
 eg:
 * ```runtime 'org.postgresql:postgresql:9.3-1100-jdbc41'```
 * ```runtime 'mysql:mysql-connector-java:5.1.24'```
