@@ -84,8 +84,8 @@ Following there is a JSON example of the output parser configuration. Data of th
 
 ```
 ## Import Data
-The ImportData objects will contain the data results of parsing an assay machine results file using a user specified parsing configuration. ImportData objects contain 4 fields. The first is an identifier for the experiment, which will correspond to the experiment identifier for the plate set created in the plate map editor. The second is an identifier for the parsing configuration used to get the import data. The other two fields are objects that contain the labels for the import data at the well, plate, and experiment levels. These label containing objects are really nested objects that contain all of the information to place a label correctly. 
-The experimentIdentifier, plateID, row, and column values are used to match the results data with the plate maps generated in the plate editor. The general structure is as follows:
+The ImportData objects contain the data results of parsing an assay machine results file using a user specified parsing configuration. ImportData objects contain 4 fields. The first is an identifier for the experiment, which will correspond to the experiment identifier for the plate set created in the plate map editor. The second is an identifier for the parsing configuration used to get the import data. The other two fields are objects that contain the labels for the import data at the well, plate, and experiment levels. These label containing objects are really nested objects that contain all of the information to place a label correctly. 
+The experimentIdentifier, plateID, row, and column values are used to match the results data with the plate maps generated in the plate editor. At the well level all labels are stored in the labels field while numeric data is stored in the rawData field as numbers rather than strings as the data came from the output file. The normalizedData field hold normalization values of the rawData. The general structure is as follows:
 
 ```
 ImportData: {
@@ -166,6 +166,14 @@ ImportData {
                         Rate: "19.484",
                         MSE: "0.0110",
                         WellQC: "Good"
+                     }
+                     rawData: {
+                        Rate: 19.484,
+                        MSE: 0.0110
+                     }
+                     normalizedData: {
+                        Rate: -0.45399
+                        MSE: 1.64532
                      }
                   },
                   {<< column 1 not shown for the sake of brevity>>},
