@@ -3,7 +3,7 @@ The output file parser allows the user to download parsed data from an assay mac
 The first format is the more readable of the two and displays all label information for a well on a single row. This file format may be downloaded on the "Experiment" tab of the parser page by clicking the "download file import" button. The format is given in tab separated value (TSV) format. The first row is a column header row. The first two columns give the plate identifier/barcode and the well identifier on that plate. The default plate identifiers are "plate 1", "plate 2", ... if the user has not set any plate identifiers for the data import. The well identifiers are listed in row letter/column number format so that the well in plate row 2 and plate column 3 is listed as "B3". Then a column is listed for each of the well level features in the data import. The feature category name is listed in the header row for the column and the value for the well is listed on that well's row. Then two blank columns are given to separate the well level label values from those at the plate and experiment levels. These label values are then listed repeatedly in the the following columns giving the label value for each well that the value applies to. An example of this format is shown below.
 
 '''
-    Plate/Barcode	Well	green light			barcode	temp
+    Plate/Barcode    Well    green light    barcode    temp
 10293	A1	this			048959	22.7
 10293	A2	file			048959	22.7
 10293	A3	is			048959	22.7
