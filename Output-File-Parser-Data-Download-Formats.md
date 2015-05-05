@@ -1,6 +1,6 @@
 The output file parser allows the user to download parsed data from an assay machine output file in two separate formats. 
 
-The first format is the more readable of the two and displays all label information for a well on a single row. This file format may be downloaded on the "Experiment" tab of the parser page by clicking the "download file import" button. The format is given in tab separated value (TSV) format. The first row is a column header row. The first two columns give the plate identifier/barcode and the well identifier on that plate. The default plate identifiers are "plate 1", "plate 2", ... if the user has not set any plate identifiers for the data import. The well identifiers are listed in row letter/column number format so that the well in plate row 2 and plate column 3 is listed as "B3". Then a column is listed for each of the well level features in the data import. The feature category name is listed in the header row for the column and the value for the well is listed on that well's row. Then two blank columns are given to separate the well level label values from those at the plate and experiment levels. These label values are then listed repeatedly in the the following columns giving the label value for each well that the value applies to. An example of this format is shown below.
+The first format is the more readable of the two and displays all label information for a well on a single row. This file format may be downloaded on the "Experiment" tab of the parser page by clicking the "download file import" button. The format is given in tab separated value (TSV) format. The first row is a column header row. The first two columns give the plate identifier/barcode and the well identifier on that plate. The default plate identifiers are "plate 1", "plate 2", ... if the user has not set any plate identifiers for the data import. The well identifiers are listed in row letter/column number format so that the well in plate row 2 and plate column 3 is listed as "B3". Then a column is listed for each of the well level features in the data import. The feature category name is listed in the header row for the column and the value for the well is listed on that well's row. Then two blank columns are given to separate the well level label values from those at the plate and experiment levels. These label values are then listed repeatedly in the the following columns giving the label value for each well that the value applies to. An example of this format is shown below for a output file showing a 384 well per plate, plate set.
 
     Plate/Barcode	Well	Rate	MSE	WellQC			protocol	author	run name	date	notebook
     plate 1	A1	19.484	0.0110	Good			HTS	Peter H	ABC 2006-10-19	19-Oct-2006	107640
@@ -67,3 +67,71 @@ The first format is the more readable of the two and displays all label informat
     ...    
 
 The second download file format is used to support parallel projects in plate assay result management and analysis. This second format is know as the "inter-group" format. The parsed output file data may be downloaded in this format by clicking the "download inter-group data format" button on the "experiment" tab. This file is given in comma separated value (CSV) format. There is no header row in this format. Each row in this format represents a single label value for a single well. The first column gives the well row index on the plate (starting at 0). The second column gives the well column index on the plate (starting at 0). The third column gives the label category name. The final column (the 4th) gives the label value for this well and label category. Values for different plates are separated by a single blank row. 
+
+    0 , 0 , Rate , 19.484
+    0 , 0 , MSE , 0.0110
+    0 , 0 , WellQC , Good
+    0 , 0 , protocol , HTS
+    0 , 0 , author , Peter H
+    0 , 0 , run name , ABC 2006-10-19
+    0 , 0 , date , 19-Oct-2006
+    0 , 0 , notebook , 107640
+    0 , 1 , Rate , 20.471
+    0 , 1 , MSE , 0.0032
+    0 , 1 , WellQC , Good
+    0 , 1 , protocol , HTS
+    0 , 1 , author , Peter H
+    0 , 1 , run name , ABC 2006-10-19
+    0 , 1 , date , 19-Oct-2006
+    0 , 1 , notebook , 107640
+    0 , 2 , Rate , 21.666
+    0 , 2 , MSE , 0.0009
+    0 , 2 , WellQC , Good
+    0 , 2 , protocol , HTS
+    0 , 2 , author , Peter H
+    0 , 2 , run name , ABC 2006-10-19
+    0 , 2 , date , 19-Oct-2006
+    0 , 2 , notebook , 107640
+    ...
+    15 , 22 , Rate , 21.436
+    15 , 22 , MSE , 0.0004
+    15 , 22 , WellQC , Good
+    15 , 22 , protocol , HTS
+    15 , 22 , author , Peter H
+    15 , 22 , run name , ABC 2006-10-19
+    15 , 22 , date , 19-Oct-2006
+    15 , 22 , notebook , 107640
+    15 , 23 , Rate , 21.685
+    15 , 23 , MSE , 0.0002
+    15 , 23 , WellQC , Good
+    15 , 23 , protocol , HTS
+    15 , 23 , author , Peter H
+    15 , 23 , run name , ABC 2006-10-19
+    15 , 23 , date , 19-Oct-2006
+    15 , 23 , notebook , 107640
+     ,  ,  ,                  
+    0 , 0 , Rate , 22.080
+    0 , 0 , MSE , 0.0002
+    0 , 0 , WellQC , Good
+    0 , 0 , protocol , HTS
+    0 , 0 , author , Peter H
+    0 , 0 , run name , ABC 2006-10-19
+    0 , 0 , date , 19-Oct-2006
+    0 , 0 , notebook , 107640
+    0 , 1 , Rate , 20.471
+    0 , 1 , MSE , 0.0013
+    0 , 1 , WellQC , Good
+    0 , 1 , protocol , HTS
+    0 , 1 , author , Peter H
+    0 , 1 , run name , ABC 2006-10-19
+    0 , 1 , date , 19-Oct-2006
+    0 , 1 , notebook , 107640
+    0 , 2 , Rate , 21.500
+    0 , 2 , MSE , 0.0003
+    0 , 2 , WellQC , Good
+    0 , 2 , protocol , HTS
+    0 , 2 , author , Peter H
+    0 , 2 , run name , ABC 2006-10-19
+    0 , 2 , date , 19-Oct-2006
+    0 , 2 , notebook , 107640
+    ...
