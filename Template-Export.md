@@ -1,12 +1,3 @@
-# Overview
-This page is an attempt at defining how teams will integrate. Based on a brief meeting with team World, we think there are three levels of integration that we could offer.
-
-- Level 1: CSV files only
-- Level 2: JSON files
-- Level 3: Service calls
-
-The minimum requirement is Level 1. We'll have some mechanism where component A from a team will export the proscribed format and component B from another team will be able to parse that format and use the data. 
-
 # CSV Format
 The following rules must be supported by all CSV parsers and formatters
 * lines beginning with a # are comments and not part of the data
@@ -25,8 +16,8 @@ The following rules must be supported by all CSV parsers and formatters
     # The next row doesn't have a compound, just empty space for that col
     0,  0,  1,  2, 3 ,  ,  2015-01-02T10:30:20Z
 
-# Plate Map 
-Models the user's layout of a plate. This format is the intended output of the Plate Map Wizard feature from another team but prior to the point where it is merged with the Compound Mappings File. The plate mapping process allows the user to create a logical mapping of wells on a plate with symbolic names for their contents. 
+# Template 
+Models the user's layout of a plate. This format is the intended output of the Plate Template Map Wizard. The plate mapping process allows the user to create a logical mapping of wells on a plate with symbolic names for their contents. 
 
 There will be a special label value named "compound" that tells us which compound to use. 
 
@@ -38,7 +29,6 @@ well-type | COMP, POS, NEG, EMPTY | yes | indicates the type of the substance in
 label-name | string | no | user supplied label name
 label-value | string | no | user supplied label value
 
-You can specify multiple labels for a well by repeating the well's coordinates in 2 or more rows OR by repeating the label's name/value pairings. 
 
 ## Example
         #row, col, well-type, (label-name, label-value)+
@@ -47,7 +37,7 @@ You can specify multiple labels for a well by repeating the well's coordinates i
         #
         0, 0, NEG, compound, A1
         0, 0, NEG, compound, B1
-        0, 1, COMP, compound, C1, other, foo
+        0, 1, COMP, compound, C1
         0, 2, COMP, compound, C1
         0, 3, COMP, compound, E1
         0, 49, EMPTY, , 
