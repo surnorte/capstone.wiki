@@ -9,7 +9,7 @@
 
 # Documentation
 * Compounds Import
-* Template Export
+* [Template Export](https://github.com/surnorte/capstone/wiki/Template-Export)
 * [Experiment Export](https://github.com/surnorte/capstone/wiki/Experiment-Export)
 * Output Parser Export
 
