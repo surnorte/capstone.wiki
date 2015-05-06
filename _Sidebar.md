@@ -10,7 +10,7 @@
 # Documentation
 * Compounds Import
 * Template Export
-* Experiment Export
+* [Experiment Export](https://github.com/surnorte/capstone/wiki/Experiment-Export)
 * Output Parser Export
 
 
