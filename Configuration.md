@@ -3,11 +3,12 @@ This project has been developed using Groovy and Grails. This section has the ba
 
 # Requirements
 + Grails 2.3.11
-+ PostgreSql database (*)
-
-(*) alternative to this, other databases may be used if properly configured.
++ PostgreSQL or other JDBC-compliant database
 
 # Setup
+
+## Grails
+Please note that using any version besides 2.3.11 may cause some of the grails plugins being used ([Spring Security Core](http://grails.org/plugin/spring-security-core) at a minimum) to fail.  Additionally, we've found that trying to build a WAR for deployment under 3.0 will run into JDK-related issues similar to [this](https://github.com/grails/grails-core/issues/608) and [this](https://jira.grails.org/browse/GRAILS-11715).
 
 ## Database Configuration
 The first thing that has to be configured is the database that will be used. By default, the project will be using H2.
