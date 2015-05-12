@@ -8,7 +8,7 @@
 
 
 # Documentation
-* [Compounds List Data Input](https://github.com/surnorte/capstone/wiki/Compound-List-Data-Formats)
+* [Compounds List Input](https://github.com/surnorte/capstone/wiki/Compound-List-Import)
 * [Template Export](https://github.com/surnorte/capstone/wiki/Template-Export)
 * [Experiment Export](https://github.com/surnorte/capstone/wiki/Experiment-Export)
 * [Output Parser Export](https://github.com/surnorte/capstone/wiki/Output-File-Parser-Data-Download-Formats)
