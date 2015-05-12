@@ -6,7 +6,7 @@ The project has been divided into different modules:
 * Plate Editor
 * Output Parser
 * Result Analysis
-* User administration
+* User Administration
 
 ## Plate Editor
 In the plate editor, the user will be able to:
