@@ -2,8 +2,8 @@
 * Install 1.8 java version "1.8.0_31"
 * Install Grails-2.3.11
 * Install IntelliJ IDEA Ultimate 15.0.4
-1* Apply for an educational full license using your harvard email: https://www.jetbrains.com/student
-2* Register license and activate product
+*1 Apply for an educational full license using your harvard email: https://www.jetbrains.com/student
+*2 Register license and activate product
 * Install mysql
 * Create user:platify password:platify, give him DBA rights
 * Create platify schema
