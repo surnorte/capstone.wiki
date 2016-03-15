@@ -1,6 +1,7 @@
 # Introduction
 * [Welcome](https://github.com/surnorte/capstone/wiki/)
 * [Configuration](https://github.com/surnorte/capstone/wiki/Configuration)
+* [Development](https://github.com/surnorte/capstone/wiki/Development)
 
 # Architecture
 * [UML](https://github.com/surnorte/capstone/wiki/UML)
